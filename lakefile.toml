@@ -1,0 +1,17 @@
+name = "p-vs-bqp"
+version = "0.1.0"
+defaultTargets = ["p-vs-bqp"]
+
+[[lean_lib]]
+name = "PVsBqp"
+
+[[lean_exe]]
+name = "p-vs-bqp"
+root = "Main"
+
+
+[[require]]
+name = "Qatlib"
+git = "https://github.com/quantum-atlas-ai/qatlib.git"
+rev = "main"
+
