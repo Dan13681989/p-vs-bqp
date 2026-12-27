@@ -1,5 +1,7 @@
 # p-vs-bqp
 
+![CI](https://github.com/Dan13681989/p-vs-bqp/actions/workflows/lean_action_ci.yml/badge.svg)
+
 Formal statements of two complexity-theory conjectures in Lean 4:
 
 - **`p_ne_np : ¬ P_eq_NP`** — P ≠ NP
@@ -52,3 +54,8 @@ You should see only two lines — the two `sorry`s. No `axiom` lines.
 ## License
 
 MIT — see `LICENSE`.
+
+
+## Related
+
+- [ULOS-FullFunctional](https://github.com/Dan13681989/ULOS-FullFunctional) — modular OS with quantum-ready modules; this repo provides the formal complexity-theoretic statements backing the quantum-readiness claim.
